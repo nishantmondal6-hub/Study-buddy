@@ -36,6 +36,61 @@ body {
     display: block;
     background-color: #BFEFFF;
     border: 10px solid #BFEFFF;
-    border-radius: 20px;
+    border-radius: 20px;  
 
+}
+.calendar {
+    position: absolute;
+    top: 20px;
+    left: 300px;
+    color: white;
+}
+.caldays {
+    position: relative;
+    top: 10px;
+    display: flex;
+    gap: 20px;
+    font-size: 28px;
+}
+.calhead {
+    border-radius: 5px;
+    background-color:rgba(162, 112, 255, 0.815);
+    text-align: center;
+    height: 40px;
+    font-size: 20px;
+
+}
+.calbtn {
+    display: flex;
+    position: absolute;
+    gap: 360px;
+    top: 33px;
+    left: 8px;
+}
+.to-do {
+    position: absolute;
+    top: 20px;
+   
+    left: 800px;
+    color: white;
+}
+.to-do input {
+    position: relative;
+    top: -15px;
+    width: 400px;
+    height: 50vh;
+}
+.to-do button {
+    position: absolute;
+    top: 510px;
+    width: 400px;
+    right: 0px;
+    height: 4vh;
+}
+.to-do h2 {
+    border-radius: 5px;
+    background-color:rgb(124, 124, 153);
+    text-align: center;
+    height: 40px;
+    font-size: 30px;
 }
