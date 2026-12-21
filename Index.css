@@ -1,0 +1,23 @@
+.navi {
+    color: white;
+    border-radius: 20px;
+    background: linear-gradient(#2e2542, rgb(124, 124, 153));
+    position: absolute;
+    width: 200px;
+    height: 100%;
+}
+
+.navi h1 {
+    text-align: center;
+}
+.navi ul {
+    position: relative;
+    text-align: left;
+
+}
+body {
+    margin: 0;
+    background: linear-gradient(rgb(2, 2, 99),rgb(47, 47, 78), #25256b);
+    backdrop-filter: blur(20px);
+    border: rgba(255, 255, 255, 0.15);
+}
