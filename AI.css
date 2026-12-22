@@ -1,0 +1,90 @@
+.he {
+    position: absolute;
+    top: -20px;
+    color: white;
+    left: 230px;
+    font-size: 30px;
+
+}
+.chat-container {
+    position: absolute;
+    top: 100px;
+    overflow-y: auto;
+    left: 250px;
+    font-size: 25px;
+    border-radius: 2px;
+    background-color: white;
+    width: 1120px;
+    height: 80vh;
+   
+}
+.chat-container h2 {
+    position: absolute;
+    padding-left: 20px;
+    top: -10px;
+}
+hr {
+    position: relative;
+    top: 60px;
+    border: 3px solid black;
+}
+.chat {
+    position: relative;
+    padding-top: 650px;
+    padding-left: 100px;
+
+}
+.chat input {
+    border-radius: 30px;
+    border: 3px solid black;
+    width: 90%;
+    height: 6%;
+}
+.chat button {
+    border-radius: 15px;
+    color: black;
+    width: 20px;
+    height: 4vh;
+    width: 4%;
+    position: relative;
+    top: 0px;
+    border: 3px solid black;
+    right: 70px;
+}
+.msg {
+    position: absolute;
+    top: 130px;
+    gap: 50px;
+
+
+    display: flex;
+    flex-direction: column;
+
+}
+.user {
+    position: relative;
+    border-radius: 15px;
+    padding-left: 950px;
+    border-radius: 20px 0px 20px 20px;
+    background-color: blue;
+    width: fit-content;
+    margin-right: auto;
+    padding: 10px 16px;
+    max-width: 75%;
+    left: 940px;
+    color: white;
+
+}
+.bot {
+    position: relative;
+    right: 20px;
+    border-radius: 15px;
+    padding: 10px 16px;
+    border-radius: 20px 20px 20px 0px;
+    background-color: blue;
+    width: fit-content;
+    max-width: 75%;
+    color: white;
+    margin-left: auto;
+
+} 

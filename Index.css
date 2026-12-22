@@ -32,6 +32,7 @@ body {
     border: rgba(255, 255, 255, 0.15);
 }
 
+
 .navi ul li:hover a {
     display: block;
     background-color: #BFEFFF;
@@ -93,4 +94,11 @@ body {
     text-align: center;
     height: 40px;
     font-size: 30px;
+}
+
+.navi ul li a:active {
+    display: block;
+    background-color: #BFEFFF;
+    border: 10px solid #BFEFFF;
+    border-radius: 20px;
 }
