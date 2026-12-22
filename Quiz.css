@@ -1,0 +1,61 @@
+.poll-container {
+    position: absolute;
+    top: 30px;
+    color: white;
+    left: 400px;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    width: 600px;
+    height: 23vh;
+    padding: 16px 20px;
+    top: 400px;
+    
+}
+
+.poll div {
+    font-size: 25px;
+}
+    
+.poll div:hover {
+    font-size: 25px;
+    background-color: rgb(155, 155, 230);
+}
+.poll button {
+    border-radius: 5px;
+    position: relative;
+    top: 40px;
+    left: 100px;
+    width: 200px;
+    height: 3vh;
+    border: 3px solid black;
+
+}
+.area {
+    position: absolute;
+    top: -300px;
+    border-radius: 10px;
+    background-color: white;
+    width: 500px;
+    height: 15vh;
+    left: 100px;
+}
+.area input {
+    border-radius: 10px;
+    border: 3px solid black;
+    width: 300px;
+    height: 4vh;
+    position: relative;
+    top: 50px;
+    left: 50px;
+}
+.area button {
+    border-radius: 15px;
+    border: 3px solid black;
+    width: 80px;
+    height: 4vh;
+    position: relative;
+    top: 50px;
+    left: 50px;
+}
+   
