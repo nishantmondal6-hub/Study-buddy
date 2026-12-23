@@ -1,0 +1,71 @@
+.flashcard-container {
+    position: absolute;
+    top: 50px;
+    color: black;
+    left: 500px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: white;
+    height: 25vh;
+    width: 350px;
+    font-size: 20px;
+
+}
+.entry {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.entry input {
+    border-radius: 15px;
+    border: 3px solid black;
+    width: 200px;
+    height: 4vh;
+}
+.entry button {
+    border-radius: 5px;
+    width: 90px;
+    height: 3vh;
+    position: relative;
+    top: -7px;
+    left: 130px;
+    border: 3px solid black;
+}
+
+.flashcard {
+    position: relative;
+    border-radius: 15px;
+    height: 30vh;
+    width: 300px;
+    text-align: center;
+    perspective: 1000px;
+    transform: preserve-3d;
+    display: flex;
+    
+}
+.front,
+.back {
+    position: absolute;
+    border-radius: 10px;
+    background-color: orange;
+    border: 3px solid black;
+    width: 300px;
+    height: 25vh;
+    backface-visibility: hidden;
+    display: flex;
+    transition: transform 0.6s;
+    display: flex;
+    top: 20px;
+    left: -280px;
+}
+.front {
+    transform: rotateY(180deg);
+}
+.flashcard:hover .back {
+    transform: rotateY(-180deg);
+   
+  
+}
+.flashcard:hover .front {
+    transform: rotateY(0deg);
+}
