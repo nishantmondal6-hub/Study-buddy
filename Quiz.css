@@ -2,7 +2,7 @@
     position: absolute;
     top: 30px;
     color: white;
-    left: 400px;
+    left: 500px;
     border-radius: 5px;
     background-color: white;
     color: black;
@@ -10,6 +10,8 @@
     height: 23vh;
     padding: 16px 20px;
     top: 400px;
+    border: 3px solid black;
+   
     
 }
 
@@ -38,7 +40,8 @@
     background-color: white;
     width: 500px;
     height: 15vh;
-    left: 100px;
+    left: 65px;
+    border: 3px solid black;
 }
 .area input {
     border-radius: 10px;
@@ -59,3 +62,6 @@
     left: 50px;
 }
    
+.navi ul li.current a {
+   
+}

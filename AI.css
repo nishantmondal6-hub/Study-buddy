@@ -2,7 +2,7 @@
     position: absolute;
     top: -20px;
     color: white;
-    left: 230px;
+    left: 250px;
     font-size: 30px;
 
 }
@@ -16,6 +16,7 @@
     background-color: white;
     width: 1120px;
     height: 80vh;
+    border: 3px solid black;
    
 }
 .chat-container h2 {
@@ -87,4 +88,7 @@ hr {
     color: white;
     margin-left: auto;
 
-} 
+}
+.navi ul li.current a {
+
+}

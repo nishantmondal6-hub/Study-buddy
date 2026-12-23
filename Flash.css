@@ -2,13 +2,15 @@
     position: absolute;
     top: 50px;
     color: black;
-    left: 500px;
+    left: 600px;
     text-align: center;
     border-radius: 10px;
     background-color: white;
     height: 25vh;
     width: 350px;
     font-size: 20px;
+    position: absolute;
+  
 
 }
 .entry {
@@ -41,6 +43,7 @@
     perspective: 1000px;
     transform: preserve-3d;
     display: flex;
+    left: -100px;
     
 }
 .front,
@@ -68,4 +71,7 @@
 }
 .flashcard:hover .front {
     transform: rotateY(0deg);
+}
+.navi ul li.current a {
+   
 }

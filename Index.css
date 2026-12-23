@@ -1,6 +1,6 @@
 .navi {
     color: white;
-    border-radius: 20px;
+    border-radius: 5px;
     background: linear-gradient(#2e2542, rgb(124, 124, 153));
     width: 200px;
     height: 100%;
@@ -9,16 +9,18 @@
 .navi h1 {
     padding-top: 20px;
     text-align: center;
+    font-family: Stencil Std, fantasy;
+    font-weight: lighter;
 }
 .navi ul {
     display: flex;
     flex-direction: column;
     gap: 80px;
-    padding-left: 10;
     text-align: left;
     list-style: none;
     font-size: 25px;
     padding-top: 30px;
+    padding: 16px 13px;
 }
 .navi a {
     color: white;
@@ -32,14 +34,16 @@ body {
     border: rgba(255, 255, 255, 0.15);
 }
 
-
+.navi ul li.current a,
 .navi ul li:hover a {
+    white-space: nowrap;
     display: block;
     background-color: #BFEFFF;
     border: 10px solid #BFEFFF;
-    border-radius: 20px;  
+    border-radius: 15px;
 
 }
+
 .calendar {
     position: absolute;
     top: 20px;
@@ -77,16 +81,20 @@ body {
 }
 .to-do input {
     position: relative;
-    top: -15px;
+    top: 470px;
     width: 400px;
-    height: 50vh;
+    height: 4vh;
+    border-radius: 10px;
+    border: 3px solid black;
 }
 .to-do button {
     position: absolute;
-    top: 560px;
+    top: 603px;
     width: 400px;
     right: 0px;
     height: 4vh;
+    border-radius: 10px;
+    border: 3px solid black;
 }
 .to-do h2 {
     border-radius: 5px;
@@ -101,4 +109,19 @@ body {
     background-color: #BFEFFF;
     border: 10px solid #BFEFFF;
     border-radius: 20px;
+}
+.tasks {
+    position: absolute;
+    border-radius: 10px;
+    background-color: white;
+    top: 90px;
+    height: 50vh;
+    color: black;
+    left: 800px;
+    width: 399px;
+    text-align: center;
+    
+    font-size: 30px;
+    overflow-y: auto;
+    border: 3px solid black;
 }
