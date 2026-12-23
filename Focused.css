@@ -1,0 +1,71 @@
+.pomodoro-container {
+    position: absolute;
+    top: 200px;
+    left: 500px;
+    border-radius: 15px;
+    background-color: rgba(184, 67, 13, 0.877);
+    color: white;
+    width: 600px;
+    height: 35vh;
+    text-align: center;
+    border: 3px solid black;
+}
+.mode {
+    position: relative;
+    top: 40px;
+    display: flex;
+    gap: 30px;
+    padding-left: 45px;
+
+}
+.mode button {
+    position: relative;
+    width: 150px;
+    height: 4vh;
+    border-radius: 10px;
+    background-color: rgba(184, 67, 13, 0.877);
+    color: white;
+    border: 3px solid black;
+}
+.pomodoro h1 {
+    position: relative;
+    font-size: 100px;
+}
+.controls {
+    position: relative;
+    display: flex;
+    gap: 30px;
+    padding-left: 45px;
+    top: -30px;   
+}
+.controls button {
+    position: relative;
+    width: 150px;
+    height: 4vh;
+    border-radius: 10px;
+    border: 3px solid black;
+    background-color: rgba(184, 67, 13, 0.877);
+    color: white;
+}
+.infos {
+    position: relative;
+    top: 40px;
+    display: flex;
+    gap: 30px;
+    padding-left: 135px;
+}
+.total {
+    border-radius: 10px;
+    background-color: rgba(184, 67, 13, 0.877);
+    padding: 15px 15px;
+    width: 100px;
+    font-size: 20px;
+    border: 3px solid black;
+}
+.completed {
+    border-radius: 10px;
+    background-color: rgba(184, 67, 13, 0.877);
+    padding: 15px 15px;
+    font-size: 20px;
+    border: 3px solid black;
+}
