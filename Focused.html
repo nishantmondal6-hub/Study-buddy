@@ -27,7 +27,18 @@
                 <button id="long">Long Break</button> 
 
             </div>
-            <h1 className="time">25:00</h1>
+            <div class="TimerDisplay" id="pomodoro-timer" data-duration="25:00">
+                <h1 class="time">25:00</h1>
+            </div>
+            <div class="TimerDisplay" id="short-timer" data-duration="5:00">
+                <h1 class="time">5:00</h1>
+            </div>
+            <div class="TimerDisplay" id="long-timer" data-duration="15:00">
+                <h1 class="time">15:00</h1>
+            </div>
+            
+
+            
             <div class="controls">
             <button id="Start">Start</button>
             <button id="Pause">Pause</button>
@@ -39,7 +50,7 @@
                     Total Time
                     <p>0h 00mins</p>
                 </div>
-                <div class="completed">
+                <div class="complete">
                     Completed Sessions
                     <p>0</p>
                 </div>
@@ -48,4 +59,6 @@
         </div>
 
     </div>
+    <script src="Focused.js"></script>
+    </html>
    
