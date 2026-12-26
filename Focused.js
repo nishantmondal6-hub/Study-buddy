@@ -7,7 +7,9 @@ const workb = document.getElementById("short-timer");
 const workc = document.getElementById("long-timer");
 
 const timers = document.querySelectorAll(".TimerDisplay");
- 
+
+
+const hrs = document.getElementById("tot");
 
 
 const starts = document.getElementById("Start");
@@ -16,6 +18,13 @@ const resets = document.getElementById("Reset");
 
 let currentTimer = null
 let myInterval = null
+
+let remainingTime = 0;
+let endTimestamp = 0;
+
+let comp = 0;
+
+let totalTime = 0;
 
 
 
@@ -88,26 +97,45 @@ changec.addEventListener("click", () => {
 
 function startTimer(TimerDisplay) {
     if(myInterval) {
-        clearInterval(myInterval)
+        return;
     }
 
-    let [minutes, seconds] = TimerDisplay.getAttribute("data-duration").split(":").map(Number);
-    let timerDuration = minutes * 60 + seconds;
+    if (remainingTime === 0) {
+        let [minutes, seconds] = TimerDisplay.getAttribute("data-duration").split(":").map(Number);
 
-    let durationInMilliseconds = timerDuration * 1000;
-    let endTimestamp = Date.now() + durationInMilliseconds;
+        remainingTime = (minutes * 60 + seconds) * 1000;
+    }
+
+    endTimestamp = Date.now() + remainingTime;
 
     myInterval = setInterval(() => {
-        let remaining = endTimestamp - Date.now();
+        remainingTime = endTimestamp - Date.now();
+        let remaining = remainingTime;
 
         if(remaining <= 0) {
             clearInterval(myInterval)
+            myInterval = null;
+            remainingTime = 0;
+
             TimerDisplay.querySelector(".time").textContent = "00:00";
+
            
+                    comp++;
+                  
+                    document.getElementById("com").textContent = comp;
+
+                let [minutes, seconds] = TimerDisplay
+                .getAttribute("data-duration")
+                .split(":").map(Number);
+
+                totalTime += minutes * 60 + seconds;
+                updateTotalTime();
+
 
             const alram = new Audio("sound.wav");
             alram.play()
-        } else {
+
+} else {
             const minutes = Math.floor(remaining / 60000)
             const seconds = Math.floor((remaining % 60000) / 1000).toFixed(0)
             const formattedTime = `${minutes}:${seconds.toString().padStart(2, "0")}`
@@ -123,3 +151,33 @@ starts.addEventListener("click", () => {
 
     }
 });
+
+stops.addEventListener("click", () => {
+    if(currentTimer) {
+        clearInterval(myInterval)
+        remainingTime = Math.max(0, endTimestamp - Date.now());
+        myInterval = null;
+    }
+});
+
+resets.addEventListener("click", () => {
+    if(currentTimer) {
+        clearInterval(myInterval);
+        myInterval = null;
+        remainingTime = 0;
+        currentTimer.querySelector(".time").textContent =
+        currentTimer.getAttribute("data-duration");
+
+    }
+});
+
+
+
+
+function updateTotalTime() {
+    let minutes = Math.floor(totalTime / 60);
+    let seconds = totalTime % 60;
+
+    hrs.textContent = `${minutes}:${seconds.toString().padStart(2, "0")}`;
+}
+
