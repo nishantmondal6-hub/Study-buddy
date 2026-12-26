@@ -44,6 +44,8 @@
     transform: preserve-3d;
     display: flex;
     left: -100px;
+    flex-direction: row;
+    flex-wrap: wrap;
     
 }
 .front,
@@ -74,4 +76,7 @@
 }
 .navi ul li.current a {
    
+}
+#flashc {
+    display: none;
 }
