@@ -7,12 +7,13 @@ const cards = document.getElementById("flashc");
 
 button.addEventListener("click", () => {
 
-    const newcards = cards.cloneNode(true);
+    const newcards = document.querySelector(".flashcard").cloneNode(true);
 
-    newcards.querySelector("#fron").textContent = question.value;
-    newcards.querySelector("#bac").textContent = answer.value;
-    newcards.style.display = "flex";
-    cards.parentElement.appendChild(newcards);
+    newcards.querySelector(".fron").textContent = question.value;
+    newcards.querySelector(".bac").textContent = answer.value;
+
+    newcards.style.display = "block";
+    cards.appendChild(newcards);
     
-})
+});
 

@@ -92,3 +92,7 @@ hr {
 .navi ul li.current a {
 
 }
+
+#us {
+    display: none;
+}
