@@ -6,6 +6,10 @@ const questiona = document.getElementById("fron");
 const cards = document.getElementById("flashc");
 
 button.addEventListener("click", () => {
+    if (cards.querySelectorAll(".flashcard:not([style*='display: none'])").length >= 6) {
+        alert("Maximum limit 6");
+        return;
+    }
 
     const newcards = document.querySelector(".flashcard").cloneNode(true);
 
@@ -14,6 +18,9 @@ button.addEventListener("click", () => {
 
     newcards.style.display = "block";
     cards.appendChild(newcards);
+
+    question.value = "";
+    answer.value = "";
     
 });
 

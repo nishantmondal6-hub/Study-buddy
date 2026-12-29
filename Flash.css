@@ -1,16 +1,20 @@
 .flashcard-container {
     position: absolute;
-    top: 50px;
+    top: 40px;
     color: black;
-    left: 600px;
+    left: 210px;
     text-align: center;
     border-radius: 10px;
     background-color: white;
     height: 25vh;
-    width: 350px;
-    font-size: 20px;
-    position: absolute;
+    width: 315px;
+    font-size: 20px;;
     box-sizing: border-box;
+    margin-left: 50px;
+    font-size: 20px;
+    box-sizing: border-box;
+    margin-left: 500px;
+    transform: translateX(-30%);
 
 }
 .entry {
@@ -41,7 +45,10 @@
     width: 300px;
     text-align: center;
     perspective: 1000px;
-    transform: preserve-3d;
+    transform-style: preserve-3d;
+    box-sizing: border-box;
+
+
 
 }
 .front,
@@ -59,6 +66,9 @@
     top: 0;
     left: 0;
     box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 .front {
     transform: rotateY(180deg);
@@ -74,7 +84,15 @@
 .navi ul li.current a {
    
 }
-
 #flashc {
-    display: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+    position: absolute;
+    top: 300px;
+    position: absolute;
+    left: 340px;
+    text-align: center;
+
 }
