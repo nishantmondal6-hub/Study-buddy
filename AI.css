@@ -9,7 +9,6 @@
 .chat-container {
     position: absolute;
     top: 100px;
-    overflow-y: auto;
     left: 250px;
     font-size: 25px;
     border-radius: 2px;
@@ -17,7 +16,7 @@
     width: 1120px;
     height: 80vh;
     border: 3px solid black;
-   
+    overflow: hidden;
 }
 .chat-container h2 {
     position: absolute;
@@ -30,9 +29,14 @@ hr {
     border: 3px solid black;
 }
 .chat {
-    position: relative;
-    padding-top: 650px;
-    padding-left: 100px;
+    position: absolute;
+    padding: 20px;
+    width: 100%;
+    left: 0;
+    top: 90px;
+    right: 0;
+    bottom: 0;
+    box-sizing: border-box;
 
 }
 .chat input {
@@ -40,45 +44,54 @@ hr {
     border: 3px solid black;
     width: 90%;
     height: 6%;
+    flex-shrink: 0;
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
 }
 .chat button {
-    border-radius: 15px;
-    color: black;
-    width: 20px;
-    height: 4vh;
-    width: 4%;
-    position: relative;
-    top: 0px; 
+    border-radius: 30px;
     border: 3px solid black;
-    right: 70px;
+    width: 5%;
+    height: 5%;
+    flex-shrink: 0;
+    position: absolute;
+    bottom: 53.5px;
+    left: 970px;
 }
 .msg {
     position: absolute;
-    top: 130px;
-    gap: 50px;
-
-
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 90px;
+    padding: 15px;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
-
+    gap: 15px;
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+    overflow-x: hidden;
 }
 .user {
     position: relative;
     border-radius: 15px;
-    padding-left: 950px;
+    padding: 10px 16px;
     border-radius: 20px 0px 20px 20px;
     background-color: blue;
     width: fit-content;
-    margin-right: auto;
-    padding: 10px 16px;
-    max-width: 75%;
-    left: 940px;
+    max-width: 45%;
     color: white;
-
+    margin-left: auto;
+    min-height: 0;
+    flex-shrink: 0;
+    overflow-wrap: break-word;
+    white-space: normal;
 }
 .bot {
     position: relative;
-    right: 20px;
     border-radius: 15px;
     padding: 10px 16px;
     border-radius: 20px 20px 20px 0px;
@@ -86,13 +99,11 @@ hr {
     width: fit-content;
     max-width: 75%;
     color: white;
-    margin-left: auto;
+    margin-right: auto;
+    flex-shrink: 0;
+    margin-left: 0;
 
 }
 .navi ul li.current a {
 
-}
-
-#us {
-    display: none;
 }

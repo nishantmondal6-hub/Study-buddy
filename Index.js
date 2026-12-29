@@ -207,3 +207,4 @@ const updateStorage = (task, taskValue, completed) => {
     );
     displayTasks();
 };
+  
