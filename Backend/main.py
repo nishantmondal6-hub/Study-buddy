@@ -3,12 +3,25 @@ from groq import Groq
 from dotenv import load_dotenv
 import os
 from pydantic import BaseModel
-
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+from fastapi.middleware.cors import CORSMiddleware
 
 load_dotenv()
 
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+
 app = FastAPI()
+
+origins = [
+    "http://127.0.0.1:5500",
+]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 class ChatRequest(BaseModel):
     message: str

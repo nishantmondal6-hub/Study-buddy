@@ -21,6 +21,8 @@ function send() {
 
     type(inmsg, "user");
 
+    res(inmsg);
+
     entry.value = "";
 
 }
@@ -32,3 +34,21 @@ entry.addEventListener("keypress", function(e) {
 });
 
 button.addEventListener("click", send);
+
+const API_URL = "http://127.0.0.1:800";
+
+async function res(inmsg) {
+    const response = await fetch(`${API_URL}/chat`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+
+        body: JSON.stringify({
+            message: inmsg
+        })
+    });
+
+    const data = await response.json();
+    type(data.response, "bot");
+}

@@ -97,7 +97,7 @@ hr {
     border-radius: 20px 20px 20px 0px;
     background-color: blue;
     width: fit-content;
-    max-width: 75%;
+    max-width: 45%;
     color: white;
     margin-right: auto;
     flex-shrink: 0;
