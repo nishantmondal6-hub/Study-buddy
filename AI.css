@@ -69,7 +69,7 @@ hr {
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 80px;
     overflow-y: auto;
     flex: 1;
     min-height: 0;
