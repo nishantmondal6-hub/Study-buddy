@@ -26,6 +26,8 @@ app.add_middleware(
 class ChatRequest(BaseModel):
     message: str
 
+class QuizRequest(BaseModel):
+    topic: str
 
 @app.get("/")
 def chat_bot():
@@ -43,3 +45,35 @@ def response(request: ChatRequest):
         model="openai/gpt-oss-20b"
     )
     return {"response": chat_completion.choices[0].message.content}
+
+@app.post("/quiz")
+def qu(request: QuizRequest):
+    chat_completion = client.chat.completions.create(
+        messages=[
+            {
+                "role":"system",
+                "content":"""
+                You are a quiz generator.
+                Generate 5 to 10 questions.
+                each question exactly have 4 options.
+                Return the result in this valid Json format:
+    {
+                "questions": [
+            {
+                "question": "Question"
+                "options": ["A", "B", "C", "D"],
+                "answer":"A"
+            }
+        ]
+    }
+        """
+            },
+
+            {
+                "role": "user",
+                "content": f"Generate a quiz about {request.topic}"
+            }
+        ],
+        model="openai/gpt-oss-20b"
+    )
+    return {"quiz": chat_completion.choices[0].message.content}
