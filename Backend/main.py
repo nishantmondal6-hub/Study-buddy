@@ -11,16 +11,15 @@ client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 app = FastAPI()
 
-origins = [
-    "http://127.0.0.1:5500",
-]
+origins = "http://127.0.0.1:5500"
+
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
-    allow_headers=["*"],
+    allow_headers=["*"]
 )
 
 class ChatRequest(BaseModel):
@@ -72,8 +71,10 @@ def qu(request: QuizRequest):
             {
                 "role": "user",
                 "content": f"Generate a quiz about {request.topic}"
-            }
+            },
+          
         ],
+        response_format={"type": "json_object"},
         model="openai/gpt-oss-20b"
     )
     return {"quiz": chat_completion.choices[0].message.content}

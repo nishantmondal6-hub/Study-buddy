@@ -35,7 +35,7 @@ entry.addEventListener("keypress", function(e) {
 
 button.addEventListener("click", send);
 
-const API_URL = "http://127.0.0.1:800";
+const API_URL = "http://127.0.0.1:8000";
 
 async function res(inmsg) {
     const response = await fetch(`${API_URL}/chat`, {
