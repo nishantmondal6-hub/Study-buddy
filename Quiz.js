@@ -1,11 +1,14 @@
 const ent = document.getElementById("int");
 const but = document.getElementById("con");
 const qw = document.getElementById("ques");
+const subj = document.getElementById("sub");
 
 const e = document.getElementById("a");
 const f = document.getElementById("b");
 const g = document.getElementById("c");
 const h = document.getElementById("d");
+
+let currentQuestion = 0;
 
 let questions = [];
 
@@ -45,19 +48,60 @@ async function res(inmsg) {
 
     questions = quiz.questions;
 
-
     console.log(questions);
 
     any();
 }
 
 function any() {
-    qw.textContent = questions[0].question;
+    qw.textContent = questions[currentQuestion].question;
 
-    const options = questions[0].options;
+    const options = questions[currentQuestion].options;
+  
 
     e.textContent = options[0];
     f.textContent = options[1];
     g.textContent = options[2];
     h.textContent = options[3];
+
+    const radio = document.querySelectorAll(`input[name="answer"]`);
+    radio.forEach((input, i) => {
+        input.value = options[i];
+        input.checked = false;
+    });
+
 }
+
+subj.addEventListener("click", () => {
+    const selected = document.querySelector(
+        'input[name="answer"]:checked'
+    );
+
+    if (!selected) {
+        alert("Please Select an Answer");
+        return;
+    } 
+    
+    const options = questions[currentQuestion].answer;
+    const answer = questions[currentQuestion].answer.trim();
+
+    const letters = ["A", "B", "C", "D"];
+
+    const correctAnswer = letters.includes(answer.toUpperCase())
+    ? options[letters.indexOf(answer.toUpperCase())]
+    : answer;
+
+        if (selected.value.trim().toLowerCase()) {
+            alert("correct");
+            currentQuestion++;
+
+            if (currentQuestion < questions.length) {
+                any();
+
+            } else {
+        alert("Quiz completed");
+            }
+    } else {
+        alert("wrong try again");
+    }
+});
