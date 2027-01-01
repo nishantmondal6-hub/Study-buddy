@@ -84,7 +84,7 @@ body {
 }
 .to-do input {
     position: relative;
-    top: 470px;
+    top: 420px;
     width: 400px;
     height: 4vh;
     border-radius: 10px;
@@ -92,7 +92,7 @@ body {
 }
 .to-do button {
     position: absolute;
-    top: 603px;
+    top: 550px;
     width: 400px;
     right: 0px;
     height: 4vh;
@@ -134,7 +134,7 @@ body {
     position: relative;
     border-radius: 15px;
     background-color: white;
-    height: 35vh;
+    height: 40vh;
     top: 5px;
 
 }

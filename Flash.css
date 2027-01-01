@@ -1,12 +1,12 @@
 .flashcard-container {
     position: absolute;
-    top: 40px;
+    top: 30px;
     color: black;
-    left: 210px;
+    left: 150px;
     text-align: center;
     border-radius: 10px;
     background-color: white;
-    height: 25vh;
+    height: 27vh;
     width: 315px;
     font-size: 20px;;
     box-sizing: border-box;
@@ -33,8 +33,8 @@
     width: 90px;
     height: 3vh;
     position: relative;
-    top: -7px;
-    left: 130px;
+    top: -5px;
+    left: 110px;
     border: 3px solid black;
 }
 
@@ -92,7 +92,7 @@
     position: absolute;
     top: 300px;
     position: absolute;
-    left: 340px;
+    left: 300px;
     text-align: center;
 
 }
