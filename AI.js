@@ -35,7 +35,7 @@ entry.addEventListener("keypress", function(e) {
 
 button.addEventListener("click", send);
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://study-buddy-ibqc.vercel.app";
 
 async function res(inmsg) {
     const response = await fetch(`${API_URL}/chat`, {
