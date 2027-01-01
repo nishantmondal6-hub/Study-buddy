@@ -11,7 +11,10 @@ client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 app = FastAPI()
 
-origins = "http://127.0.0.1:5500"
+origins = [
+"http://127.0.0.1:5500",
+"https://study-buddy-ef3z.vercel.app"
+]
 
 
 app.add_middleware(
