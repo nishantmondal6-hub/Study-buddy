@@ -27,7 +27,7 @@ but.addEventListener("click", () => {
     snd();
 });
 
-const API_URL = "https://study-buddy-ibqc.vercel.app/";
+const API_URL = "https://study-buddy-ibqc.vercel.app";
 
 
 async function res(inmsg) {
