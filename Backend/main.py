@@ -13,7 +13,7 @@ app = FastAPI()
 
 origins = [
 "http://127.0.0.1:5500",
-"https://study-buddy-ef3z.vercel.app"
+"https://study-buddy-ef3z.vercel.app/"
 ]
 
 
