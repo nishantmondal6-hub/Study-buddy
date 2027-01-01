@@ -82,7 +82,7 @@ subj.addEventListener("click", () => {
         return;
     } 
     
-    const options = questions[currentQuestion].answer;
+    const options = questions[currentQuestion].options;
     const answer = questions[currentQuestion].answer.trim();
 
     const letters = ["A", "B", "C", "D"];
