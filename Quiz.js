@@ -91,7 +91,7 @@ subj.addEventListener("click", () => {
     ? options[letters.indexOf(answer.toUpperCase())]
     : answer;
 
-        if (selected.value.trim().toLowerCase()) {
+        if (selected.value.trim().toLowerCase() === correctAnswer.trim().toLowerCase()) {
             alert("correct");
             currentQuestion++;
 
