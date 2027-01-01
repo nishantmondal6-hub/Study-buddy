@@ -1,7 +1,7 @@
 <h1>Study Buddy</h1>
 <p>This Project is created using fastapi+html.
 <h2>Here is the link for that:</h2>
-
+https://study-buddy-backend-rmeq.vercel.app/
 <h1>Study Buddy Functions:</h1>
 It is a tool that help students in their studies.
 <img src="pic.png"></img>
